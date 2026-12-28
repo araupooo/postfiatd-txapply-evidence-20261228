@@ -1,0 +1,22 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  harness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic harness and compare byte-for-byte
+        run: |
+          python3 evidence/2026-12-27-txapply/harness/model.py > /tmp/harness.log
+          diff -u evidence/2026-12-27-txapply/logs/harness.log /tmp/harness.log
+          python3 evidence/2026-12-27-txapply/harness/model.py --json > /tmp/harness-full.log
+          sed -n '/^{/,$p' /tmp/harness-full.log > /tmp/harness.json
+          diff -u evidence/2026-12-27-txapply/logs/harness.json /tmp/harness.json
+      - name: Verify manifest
+        working-directory: evidence/2026-12-27-txapply
+        run: sha256sum -c MANIFEST.sha256
+      - name: Pin script (bash)
+        run: bash evidence/2026-12-27-txapply/scripts/verify-upstream-pin.sh

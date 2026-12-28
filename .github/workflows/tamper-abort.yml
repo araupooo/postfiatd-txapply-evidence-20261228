@@ -1,0 +1,17 @@
+name: tamper-abort
+on: [push, pull_request]
+jobs:
+  tamper:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tampered copy must fail manifest verification
+        run: |
+          cp -r evidence/2026-12-27-txapply /tmp/tampered
+          echo tamper >> /tmp/tampered/REPORT.md
+          cd /tmp/tampered
+          if sha256sum -c MANIFEST.sha256; then
+            echo "ERROR tamper not detected"; exit 1
+          else
+            echo "tamper detected as expected"
+          fi
