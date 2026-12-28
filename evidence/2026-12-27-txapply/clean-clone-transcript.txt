@@ -1,0 +1,28 @@
+Clean-copy reproduction (synthetic harness; does not execute postfiatd)
+Pinned upstream commit: 0085a1ff885d6a446369cf73a4430f75af22be55
+
+$ cp -r pack-txapply clone-txapply && cd clone-txapply
+$ python3 evidence/2026-12-27-txapply/harness/model.py > /tmp/clone-txapply.log
+harness_exit=0
+SUMMARY passed=59 total=59 synthetic=true executes_postfiatd=false
+TIP_SHA256=cf8bdd307d47f0901dc130278638a10d24718a70dac2d14202c57771daf5aeb9
+$ diff evidence/2026-12-27-txapply/logs/harness.log /tmp/clone-txapply.log
+BYTE_IDENTICAL
+0983b598015496c5825becacca6cac5c2cc94027252a1b2c8fafc7371ee34832  evidence/2026-12-27-txapply/logs/harness.log
+0983b598015496c5825becacca6cac5c2cc94027252a1b2c8fafc7371ee34832  /tmp/clone-txapply.log
+$ bash evidence/2026-12-27-txapply/scripts/verify-upstream-pin.sh /path/to/pinned/upstream
+PIN_COMMIT 0085a1ff885d6a446369cf73a4430f75af22be55
+PIN PASS
+$ cd evidence/2026-12-27-txapply && sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+logs/harness.json: OK
+logs/harness.log: OK
+scripts/verify-upstream-pin.sh: OK
+clean-clone-transcript.txt: OK
+$ cp -r evidence/2026-12-27-txapply /tmp/tampered-txapply && echo tamper >> /tmp/tampered-txapply/REPORT.md
+$ cd /tmp/tampered-txapply && sha256sum -c MANIFEST.sha256; echo exit=$?
+REPORT.md: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
+exit=1
