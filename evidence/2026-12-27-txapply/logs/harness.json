@@ -1,0 +1,363 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "digest": "2d14af3cb12be8362069b37fb2d59331add5da310b1a007f5f6baecd53a937de",
+      "name": "preflight_ok",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "664182148951acaed9d7796e57cf9b11f78c8301f58e503fd7e6597482d028bf",
+      "name": "preflight_negative_fee",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "cdf89063d8fe82c6dce47cc6d508af6dc4f3882c3f4e22a087b1eb6eb9dfd283",
+      "name": "preflight_bad_account",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "8c5151a54af4908aef107bdd78aab2d5fcad1bb0adc45ebbbd3ae53796a44bf3",
+      "name": "preflight_unknown_type",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "d3de0dbad57ecff6958a822420e641f1dd9dc6964f5ef18059432b85d3fec105",
+      "name": "preflight_type_specific",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "20a32ee36cadc5114c56e8e822cf695fc49f6f0452bd06f9a5c0740946384e7f",
+      "name": "consequences_normal_fee",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "61cc1cb122be2c081c5c761d4d4f981928a6480b607c76f6395435e6e1109d14",
+      "name": "consequences_potential_spend_excludes_fee",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "2842a25d933b58349e5fba296004721ef893eaf98005f5262ab5553ac6f14e26",
+      "name": "consequences_seq_consumed_one",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "21c76fff7d8b3b239628d93b9f26a8893187281f64ea5f9f12683f5a4543f8a0",
+      "name": "consequences_blocker",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "b3c749dc8c15ce9b27bbf93c6540bd4aad516bc29fc7b6ccb32db2a11c29058c",
+      "name": "consequences_custom_sequences",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "f61b63c77e2a106ef5c17ebb1252f57d2f63136a5fe465dfdc8f6986b87b8784",
+      "name": "consequences_ticket_consumes_no_seq",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "780a00951928ea094b17a0f55f96c253df072480a74f19256c04d4a445885261",
+      "name": "consequences_failed_preflight_zero",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "a3d88e79bf7bdf45a2094efc502e8af0ad1ce2d483f9b77be1639e6f6757440a",
+      "name": "base_fee_plain",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "b5fe8c0c407687bc2a6da85beccb7d87b72cc672ede78f50ac21ae535b70e267",
+      "name": "base_fee_multisigners",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "41b42ed7607d8a365c3ed15394f5004ae7e86c2d251eeb41330162b2c520e5c5",
+      "name": "minimum_fee_load_scaled",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "12615ead26d39e89c293b22f4737b5e52884b43c4e90dce5e96124fe48ce05f6",
+      "name": "minimum_fee_unlimited_unscaled",
+      "passed": true
+    },
+    {
+      "detail": "['checkSeqProxy', 'checkPriorTxAndLastLedger', 'checkSign', 'checkFee', 'checkPermission', 'preclaim']",
+      "digest": "9d659dfe3cbe902eee8a16107341a2609ae69c2f571d5fda1b3368ac06edb8a9",
+      "name": "preclaim_order",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "4d77d6694cc77fb1e45dd992d665ac171062a55a6ac0f2e0afecd233ab31231f",
+      "name": "preclaim_skips_when_preflight_failed",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "547cee246f87baecf9c25a4a127948069103eb3938281ce20e4d02bab890b5d9",
+      "name": "preclaim_past_seq_before_sign",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "171927fecd318c75d372de5513c33eacb447602508d037dc6f3e401094e07110",
+      "name": "preclaim_future_seq_retryable",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "967da55a1ab99e2718baaf26c25c0571148c20764b9625f4238a84a6a4870e6b",
+      "name": "preclaim_bad_sign_not_tec",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "8c2304002bd595439e19c69c82fda560ab6a12c052abc0da95e8dfe7d3ba8b0c",
+      "name": "preclaim_wrong_prior",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "c721bf4a01594990e041e81f8f55461c790bfd640209832bf801c70ffdc66757",
+      "name": "preclaim_last_ledger_passed",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "2e549f488ebae2f8e014dbbd8d9508631b99b206bf3c6b13a2cffcb72f58e9e3",
+      "name": "preclaim_no_account",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "c7501cbd0caeffc3ca3e54182523ea09308109db5b8b31c273b067c741c810df",
+      "name": "preclaim_ticket_ok",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "8dc4d105eea28610f82890f01c885566eb738e6a2fd807eb81a51805cc6f8683",
+      "name": "preclaim_ticket_missing_future",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "79a5f1b470950bd3bae0de1a8b836688aed22aef57cde9ce6cb6fda980ea7b76",
+      "name": "checkfee_insufficient_open",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "8a9917dce3a04d36cd41fd693bb2db94659d4ce3080d184ad6720606138230c8",
+      "name": "checkfee_exact_minimum",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "cadc435e78c7f2c8ea23f57f1e09b9350e1d0622ead48c573ddc2049e9b34488",
+      "name": "checkfee_closed_skips_minimum",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "7f327ee493a6271e4bd7322fc9bbf7a6b7eef18927c705c22cf6d457cb63c3e1",
+      "name": "checkfee_zero_ok",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "08234fcfe47888b15ebf18b3a644ec0f9a68bcba6e540968f5f35b1615eff43e",
+      "name": "checkfee_balance_below_fee_open",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "58b3e86c402f7afe9654e3198f861e8456642aabed7eb1e1601fc08b704f3c95",
+      "name": "checkfee_batch_inner_zero",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "7231afda43e8ba7d0852a921583befe17f9034a2eeae3bc46f37387376c8f33d",
+      "name": "checkfee_batch_inner_nonzero_rejected",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "431acde4493c69bbf3eeb35f40caa54ae2df36e535c8d4486c80e2d050d2105c",
+      "name": "checkfee_delegate_payer",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "dc0e92f03b1205dc38e114d0ca16749403bb41b2f726544d1d8adc0a066732b1",
+      "name": "preclaim_permission_after_fee",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "8298976241dfa1f8fc10175068261e95336df0f9ed9453ba8ea9291a6f1e924a",
+      "name": "preclaim_type_specific_tec",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "78cde9a537bc48e3393f8a38a5fdd13227409c4304af065f20322cffec557194",
+      "name": "likely_tes",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "daceefe9d514425e0eca4dda28c897dd1bc223b651d490f8c13d475fbe45edff",
+      "name": "likely_tec_hard",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "23c19bff446ee10b2677013a9df7a911ab389be5b1b36f99a4b7db5ec3a5503d",
+      "name": "likely_tec_retry_not_hard",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "4abe67ff507433a288f6c1846952aeda2e4bcbb9ddf62d4b91b3c52fbfd86c12",
+      "name": "likely_ter_false",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "55078f1af62bd95a02448dd98b3030985f258c9845cf47df70813b493381a10a",
+      "name": "apply_success_applied",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "b1f1d22ce6041ca6d99c34bd931cb69855d199e297178672d92c78bd520aded6",
+      "name": "apply_success_fee_and_seq",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "1c4e70760c6dcc603f9a8a5b47126b8c2b9c2467035b4d86a52837bbf2cc7519",
+      "name": "apply_success_open_no_destroy",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "d2b687c501b3f3d2a1f0bb1f98e20ca78128eb3187b582706171bdb7f2f783c1",
+      "name": "apply_closed_destroys_fee",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "5ad68ef5fdedc62c83ac80962461df6de0899dc2badf2cfdb5eacdf0f037b83d",
+      "name": "apply_tec_claims_fee_only",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "e7a75f631e020bb1eb6c9d212afdb4a4e8d772bc01bed93fba604774c8eb55dc",
+      "name": "apply_preclaim_tec_claims_fee",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "86f51ac2c5c9e5f7400d8890ea2f6616fa42c32287c587785284cef161df281f",
+      "name": "apply_ter_not_applied_no_fee",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "3d0c838c0f154ee481d34ae54f99288c5630a8ea960623f560d64b4b24b0ccda",
+      "name": "doapply_view_seq_mismatch_exception",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "6461583ff0e502b62142f76b5ccfaa31fbbfe64eddf3f7b0de5729b21f873696",
+      "name": "apply_oversize_tec_fee_claim",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "6d43a4cf2da73da1e7f0a137097cad14935f7c628da5861b9c313402c43fde61",
+      "name": "apply_invariant_fail_fee_only",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "cec21b6cf0f178958e5dc4a1fa152e5d12c82a50d4b6380c958ce5dc4bf49378",
+      "name": "apply_dry_run_not_applied",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "1ac6c2b1f7742fae36f8a55a73f39fc4840fd9605bf16b321fea22f27e41ee52",
+      "name": "apply_ticket_consumed_seq_unchanged",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "34f11327a8762cceff08b769e7cd326ad96b9e980f0f67fd066a92b08a8a2f04",
+      "name": "apply_delegate_pays_fee",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "24c931c482cf884b9553191d231cae16821522ba9ce5cddd079dc7e263fdbfe0",
+      "name": "applytxn_success",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "0ac5a15ab9887b34562b3eeda52417f9afb3e0b8b5ff5a03478853c130c079f9",
+      "name": "applytxn_tef_fail",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "3411048828ff374dfabfa77bc4b52ebe4f304e71d137b15a0af6bdca2a6baa0a",
+      "name": "applytxn_tem_fail",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "f32820f9779c5d05edba289e723c7a7f6ee43fe47b2efcd9011d37a56309ebf0",
+      "name": "applytxn_tel_fail",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "d802fda768fe5230ea2e7d6d477add0f5f406140ae630778d679222d931d96a5",
+      "name": "applytxn_ter_retry",
+      "passed": true
+    },
+    {
+      "detail": "",
+      "digest": "bb3670522ff5bb16a1097ae591d25d8617018dcbea2359b4381f569fa441b9e2",
+      "name": "applytxn_retry_assured_tec_retries",
+      "passed": true
+    }
+  ],
+  "executes_postfiatd": false,
+  "passed": 59,
+  "synthetic": true,
+  "tip_hash": "cf8bdd307d47f0901dc130278638a10d24718a70dac2d14202c57771daf5aeb9",
+  "total": 59
+}
